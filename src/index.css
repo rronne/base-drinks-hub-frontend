@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #C9A84C;
+  --color-gold-light: #F0C040;
+  --color-gold-dark: #8B6914;
+
+  --color-dark: #0a0a0a;
+  --color-dark-100: #111111;
+  --color-dark-200: #1a1a1a;
+  --color-dark-300: #242424;
+  --color-dark-400: #2e2e2e;
+
+  --color-green-badge: #1B4D2E;
+
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  background: #0a0a0a;
+  color: white;
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.card {
+  @apply bg-dark-200/80 border border-gold/10 rounded-2xl backdrop-blur-xl p-5;
+}
+
+.btn-gold {
+  @apply inline-flex items-center justify-center
+  px-4 py-2
+  bg-gold hover:bg-gold-light
+  text-black font-semibold
+  rounded-xl
+  transition-all duration-200;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center
+  px-4 py-2
+   bg-gray-500/80 hover:bg-gold-light
+  border border-gold/10
+  text-black rounded-xl
+  transition-all duration-200;
+}
